@@ -40,6 +40,8 @@ npx skills add neutree-ai/reviewdeck --skill reviewdeck --global
 
 ## Review A PR
 
+Run `gh pr diff` in the repository under review, not in the reviewdeck checkout:
+
 ```bash
 gh pr diff 123 > pr.diff
 npx reviewdeck@^0.6.0 index pr.diff > pr.index.txt
