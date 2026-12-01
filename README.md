@@ -1,5 +1,7 @@
 # reviewdeck
 
+English | [简体中文](README.zh-CN.md)
+
 Split large PR diffs into reviewable sub-patches via LLM-assigned groups.
 
 ## Status
